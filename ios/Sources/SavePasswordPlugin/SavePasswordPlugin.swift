@@ -9,7 +9,7 @@ import AuthenticationServices
  */
 @objc(SavePasswordPlugin)
 public class SavePasswordPlugin: CAPPlugin, CAPBridgedPlugin, ASAuthorizationControllerDelegate, ASAuthorizationControllerPresentationContextProviding {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "SavePasswordPlugin"
 
     public let jsName = "SavePassword"
