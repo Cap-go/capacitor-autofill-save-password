@@ -155,8 +155,6 @@ Note the two paths differ in what they report back. `SecAddSharedWebCredential` 
 
 On 26.2 and later you can also pass `title` to control the name the credential is filed under. Without it the password manager falls back to the bare domain, so users see `app.example.com` rather than your product name. The old API has no equivalent, so `title` is ignored below 26.2.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -166,6 +164,8 @@ On 26.2 and later you can also pass `title` to control the name the credential i
 - [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — Use `capacitor-secure-storage` for app-private encrypted tokens/secrets, or `capacitor-autofill-save-password` to save/read credentials via the OS AutoFill password manager.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
