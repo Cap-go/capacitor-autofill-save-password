@@ -157,6 +157,16 @@ On 26.2 and later you can also pass `title` to control the name the credential i
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-native-biometric`](https://github.com/Cap-go/capacitor-native-biometric) ([docs](https://capgo.app/docs/plugins/native-biometric/)) — Native OS password-manager autofill save/read dialog (`promptDialog` / `readPassword`). Integrates with OS AutoFill password managers rather than app-private Keychain KV storage.
+- [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — Use `capacitor-secure-storage` for app-private encrypted tokens/secrets, or `capacitor-autofill-save-password` to save/read credentials via the OS AutoFill password manager.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`promptDialog(...)`](#promptdialog)
