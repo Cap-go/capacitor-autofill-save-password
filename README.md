@@ -1,13 +1,17 @@
-# @capgo/capacitor-autofill-save-password
+# Capacitor Autofill Save Password Plugin: Native Password Manager Prompt
+
+<a id="capgocapacitor-autofill-save-password"></a>
 
 Show the native save password prompt after login in your Capacitor app, so credentials land in the user's password manager, such as iCloud Keychain or Google Password Manager. Users sign in faster next time with autofill.
+
+`@capgo/capacitor-autofill-save-password` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_autofill_save_password"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-autofill-save-password" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
   <p><b>Capgo</b>: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.</p>
   <h2><a href="https://capgo.app/register/?ref=plugin_autofill_save_password">➡️ Get started for free</a></h2>
-  <p>14-day unlimited free trial. No credit card required</p>
+  <p>14-day free trial</p>
 </div>
 
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_autofill_save_password) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-autofill-save-password` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-autofill-save-password to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_autofill_save_password) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_autofill_save_password)
@@ -42,9 +46,11 @@ Fork of original plugin to work with Capacitor 7+
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/autofill-save-password/
+Read the full [Capacitor Autofill Save Password plugin documentation](https://capgo.app/docs/plugins/autofill-save-password/) on the Capgo docs, or start with the [Capacitor Autofill Save Password getting started guide](https://capgo.app/docs/plugins/autofill-save-password/getting-started/).
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -56,20 +62,11 @@ The most complete doc is available here: https://capgo.app/docs/plugins/autofill
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+Upgrading an existing app from v8? Read [Migrating from v8 to v9](#migrating-from-v8-to-v9) before you run the install command, because v9 needs Capacitor 9 installed in the same step.
 
-v9 of `@capgo/capacitor-autofill-save-password` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+<a id="install"></a>
 
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-autofill-save-password@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Autofill Save Password plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -90,7 +87,9 @@ npm install @capgo/capacitor-autofill-save-password
 npx cap sync
 ```
 
-## Prerequisite
+<a id="prerequisite"></a>
+
+## iOS associated domains setup
 You must set up your app’s associated domains. To learn how to set up your app’s associated domains, see [Supporting Associated Domains](https://developer.apple.com/documentation/safariservices/supporting_associated_domains) in Apple Developer document.
 
 Then add in your `App.entitlements`
@@ -104,7 +103,9 @@ Then add in your `App.entitlements`
 
 To associate your domain to your app.
 
-## How to use
+<a id="how-to-use"></a>
+
+## Usage: save a password after login
 ```ts
 import { Capacitor } from '@capacitor/core';
 import { SavePassword } from '@capgo/capacitor-autofill-save-password';
@@ -155,6 +156,19 @@ Note the two paths differ in what they report back. `SecAddSharedWebCredential` 
 
 On 26.2 and later you can also pass `title` to control the name the credential is filed under. Without it the password manager falls back to the bare domain, so users see `app.example.com` rather than your product name. The old API has no equivalent, so `title` is ignored below 26.2.
 
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-autofill-save-password` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-autofill-save-password@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -165,7 +179,9 @@ On 26.2 and later you can also pass `title` to control the name the credential i
 
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Autofill Save Password plugin API
 
 <docgen-index>
 
@@ -187,7 +203,7 @@ promptDialog(options: Options) => Promise<void>
 
 Save a password to the keychain.
 
-On iOS 26.2 and later, resolving means the system accepted the request —
+On iOS 26.2 and later, resolving means the system accepted the request,
 not that the credential was stored. The save prompt belongs to the system
 and the user's choice is not reported back, so do not treat a resolved
 promise as confirmation. Below 26.2, and on Android, dismissing the prompt
